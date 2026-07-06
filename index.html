@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div>
+            <h1>STUDENT ATTENDANCE</h1>
+        </div>
+    </header>
+    <main>
+        <form onsubmit="submitForm(event)">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required><br><br>
+            <label for="roll">Roll Number:</label>
+            <input type="text" id="roll" name="roll" required><br><br>
+            <label for="course" >Course:</label>
+            <select id="course" name="course" placeholder="Select a course" required>
+                <option value="MCA">MCA</option>
+                <option value="MSC">MSC</option>
+                <option value="MBA">MBA</option>
+                <option value="BCA">BCA</option>
+            </select><br><br>
+            <label for="attendance">Attendance:</label>
+            <input type="radio" id="present" name="attendance" value="present" required>
+            <label for="present">Present</label>
+            <input type="radio" id="absent" name="attendance" value="absent" required>
+            <label for="absent">Absent</label><br><br>
+            <input type="submit" value="Submit">
+        </form>
+        <div id="result"></div>
+        <script src="app.js"></script>
+    </main> 
+</body>
+</html>

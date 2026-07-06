@@ -1,0 +1,49 @@
+header{
+    background-color: #004a86;
+    text-align: center;
+    color: white;
+    padding: 8px;
+    border-radius: 5px;
+}
+
+form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 50px;
+}
+
+label{
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input[type="text"]{
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+input[type="submit"]{
+    padding: 5px 10px;
+    border-radius: 5px;
+    border: none;
+    background-color: #004a86;
+    color: white;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover{
+    background-color: #003366;
+}
+
+input[type = "radio"]{
+    margin-top: -5px;
+}
+
+#course{
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
